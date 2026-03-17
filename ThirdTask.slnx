@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ThirdTask/ThirdTask.vcxproj" Id="ed945cf7-e063-4407-943d-dd957fcc109c" />
+</Solution>
